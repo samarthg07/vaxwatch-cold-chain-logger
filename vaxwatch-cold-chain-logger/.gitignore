@@ -1,0 +1,19 @@
+# Build output
+build/
+*.o
+*.d
+*.out
+*.exe
+
+# Runtime data generated while using the application
+data/readings.txt
+data/readings.txt.tmp
+data/fridge_report.txt
+
+# Logs, crash dumps and editor files
+*.log
+core
+*.swp
+*~
+.vscode/
+.idea/
